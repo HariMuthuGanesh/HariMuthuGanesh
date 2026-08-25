@@ -1,227 +1,320 @@
 <h1 align="center">Hi 👋, I'm Hari Muthu Ganesh R</h1>
 
 <h3 align="center">
-💻 Full Stack Developer • 🔐 Cybersecurity Enthusiast • 🤖 AI Explorer
+💻 Full Stack Developer | 🔐 Cybersecurity Enthusiast | 🤖 AI Explorer
 </h3>
 
 <p align="center">
-  <a href="https://harimuthuganesh.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-00C853?style=for-the-badge" />
+  <a href="https://harimuthuganesh.github.io/Portfolio/v1/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome">
   </a>
+
   <a href="https://www.linkedin.com/in/harimuthuganesh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
   </a>
+
   <a href="https://github.com/HariMuthuGanesh">
-    <img src="https://img.shields.io/github/followers/HariMuthuGanesh?style=for-the-badge" />
+    <img src="https://img.shields.io/github/followers/HariMuthuGanesh?style=for-the-badge">
   </a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Cybersecurity+Learner;Secure+Code+Builder;Problem+Solver;Generative+AI+Explorer" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariMuthuGanesh&label=Profile+Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
-## 🚀 About Me
+<p align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Cybersecurity+Enthusiast;Secure+Software+Builder;AI+Application+Developer;Problem+Solver;Always+Learning+New+Technologies" />
+
+</p>
+
+---
+
+# 🚀 About Me
 
 ```yaml
 Name: Hari Muthu Ganesh R
 
-Role:
+Education:
+  Computer Science Engineering
+
+Roles:
   - Full Stack Developer
   - Cybersecurity Enthusiast
+  - AI Explorer
+
+Currently Learning:
+  - Offensive Security
+  - Web Security
+  - AI Agents
+  - Cloud Computing
 
 Interests:
-  - Web Development
-  - Cybersecurity
+  - Secure Software Development
   - Ethical Hacking
   - OSINT
-  - AI & LLMs
-  - Secure Coding
-
-Current Focus:
-  - Building Secure Applications
-  - Learning Offensive Security
-  - Exploring Generative AI
+  - LLM Applications
+  - DevOps
 ```
 
 ---
 
-## 🌐 Portfolio
+# 🌐 Portfolio
 
-### 🔗 Live Website
+### 🔗 Portfolio Website
 
-**https://harimuthuganesh.github.io/Portfolio/**
-
-Explore my:
-
-- Projects
-- Technical Skills
-- Certifications
-- Experience
-- Contact Information
+https://harimuthuganesh.github.io/Portfolio/
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Tech Stack
 
-### Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" />
-</p>
-
-### Frontend
+## Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap" />
-</p>
-
-### Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-### Tools & Platforms
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
 </p>
 
 ---
 
-## 🔐 Cybersecurity Focus
+## Frontend
 
-<table>
-<tr>
-<td>🌐 Network Security</td>
-<td>🔍 OSINT</td>
-</tr>
-
-<tr>
-<td>🛡️ Web Security</td>
-<td>🔒 Cryptography</td>
-</tr>
-
-<tr>
-<td>🐧 Linux</td>
-<td>⚙️ Secure Coding</td>
-</tr>
-
-<tr>
-<td>🎯 OWASP Top 10</td>
-<td>🚨 Penetration Testing</td>
-</tr>
-</table>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## Backend
 
-### 🌐 Portfolio Website
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
+</p>
+
+---
+
+## Database
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
+</p>
+
+---
+
+## DevOps & Cloud
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,aws,vercel,netlify" />
+</p>
+
+---
+
+## Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma,idea,bash" />
+</p>
+
+---
+
+# 🔐 Cybersecurity
+
+| Domain | Skills |
+|---------|--------|
+| 🌐 Web Security | OWASP Top 10 |
+| 🛡 Network Security | Packet Analysis |
+| 🔍 OSINT | Investigation |
+| 🔒 Cryptography | Encryption Basics |
+| 🐧 Linux | Administration |
+| 🎯 Pentesting | Beginner |
+| ⚙ Secure Coding | Best Practices |
+
+---
+
+# 🚀 Featured Projects
+
+## 🌐 Portfolio Website
 
 🔗 https://harimuthuganesh.github.io/Portfolio/
 
-Personal portfolio showcasing projects, skills, certifications, and experience.
+Modern responsive portfolio showcasing
+
+- Skills
+- Projects
+- Certifications
+- Contact
+- Resume
 
 ---
 
-### 🔐 Cybersecurity Projects
+## 🔐 Cybersecurity
 
-- Vulnerability Assessment Tools
-- Security Research Projects
-- OSINT Investigations
-- Secure Coding Practices
+- Vulnerability Scanner
+- Secure Authentication
+- Password Security
+- OSINT Investigation
+- Security Research
 
 ---
 
-### 🤖 AI Projects
+## 🤖 AI Projects
 
-- LLM Integrations
-- AI-Powered Applications
+- AI Chat Applications
 - Prompt Engineering
-- Generative AI Experiments
+- LLM Integrations
+- AI Automation
 
 ---
 
-## 🌍 Coding Profiles
+# 📚 Coding Profiles
 
 <p align="center">
 
 <a href="https://leetcode.com/u/Hari_Ganesh_R/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode">
+
 </a>
 
 <a href="https://www.hackerrank.com/profile/hariganesh260">
-<img src="https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge&logo=hackerrank" />
+
+<img src="https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge&logo=hackerrank">
+
 </a>
 
 <a href="https://www.skillrack.com/faces/resume.xhtml?id=485830&key=9dd1edbba3ada563be737c45555535f6361cb91e">
-<img src="https://img.shields.io/badge/Skillrack-Profile-blue?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/SkillRack-Profile-blue?style=for-the-badge">
+
 </a>
 
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+# 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HariMuthuGanesh&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariMuthuGanesh&layout=compact&theme=tokyonight" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HariMuthuGanesh&show_icons=true&theme=tokyonight&rank_icon=github&include_all_commits=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariMuthuGanesh&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HariMuthuGanesh&theme=tokyonight" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=HariMuthuGanesh&theme=tokyonight"/>
+
 </p>
 
 ---
 
-## 📈 Contribution Graph
+# 📈 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HariMuthuGanesh&theme=tokyo-night" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HariMuthuGanesh&theme=tokyo-night"/>
+
 </p>
 
 ---
 
-## 🤝 Connect With Me
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=HariMuthuGanesh&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Snake
+
+> Enable GitHub Actions first.
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/HariMuthuGanesh/HariMuthuGanesh/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# 📜 Certifications
+
+- Google
+- Cisco
+- NPTEL
+- IBM
+- Microsoft
+- Coursera
+
+---
+
+# 🎯 Current Goals
+
+- Build Secure Full Stack Applications
+
+- Master Offensive Security
+
+- Learn Cloud Security
+
+- Contribute to Open Source
+
+- Participate in CTF Competitions
+
+- Build AI Powered Applications
+
+---
+
+# 📫 Connect With Me
 
 <p align="center">
 
 <a href="https://www.linkedin.com/in/harimuthuganesh/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+
 </a>
 
 <a href="https://github.com/HariMuthuGanesh">
-<img src="https://skillicons.dev/icons?i=github" />
+
+<img src="https://skillicons.dev/icons?i=github"/>
+
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+
+<img src="https://skillicons.dev/icons?i=gmail"/>
+
 </a>
 
 </p>
 
 ---
 
-## 💡 Philosophy
+# 💡 Quote
 
-> Think differently. Build securely. Solve boldly. Learn endlessly.
+> "Think Securely. Build Reliably. Learn Continuously."
 
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+
+<img src="https://komarev.com/ghpvc/?username=HariMuthuGanesh&label=Visitors&color=blueviolet&style=for-the-badge"/>
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my GitHub Profile!
+
+If you like my work, consider giving a ⭐ to my repositories.
+
 </p>
