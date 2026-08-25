@@ -115,55 +115,6 @@ https://harimuthuganesh.github.io/Portfolio/
 
 ---
 
-# 🔐 Cybersecurity
-
-| Domain | Skills |
-|---------|--------|
-| 🌐 Web Security | OWASP Top 10 |
-| 🛡 Network Security | Packet Analysis |
-| 🔍 OSINT | Investigation |
-| 🔒 Cryptography | Encryption Basics |
-| 🐧 Linux | Administration |
-| 🎯 Pentesting | Beginner |
-| ⚙ Secure Coding | Best Practices |
-
----
-
-# 🚀 Featured Projects
-
-## 🌐 Portfolio Website
-
-🔗 https://harimuthuganesh.github.io/Portfolio/
-
-Modern responsive portfolio showcasing
-
-- Skills
-- Projects
-- Certifications
-- Contact
-- Resume
-
----
-
-## 🔐 Cybersecurity
-
-- Vulnerability Scanner
-- Secure Authentication
-- Password Security
-- OSINT Investigation
-- Security Research
-
----
-
-## 🤖 AI Projects
-
-- AI Chat Applications
-- Prompt Engineering
-- LLM Integrations
-- AI Automation
-
----
-
 # 📚 Coding Profiles
 
 <p align="center">
@@ -190,87 +141,6 @@ Modern responsive portfolio showcasing
 
 ---
 
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HariMuthuGanesh&show_icons=true&theme=tokyonight&rank_icon=github&include_all_commits=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariMuthuGanesh&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=HariMuthuGanesh&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HariMuthuGanesh&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=HariMuthuGanesh&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Snake
-
-> Enable GitHub Actions first.
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/HariMuthuGanesh/HariMuthuGanesh/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 📜 Certifications
-
-- Google
-- Cisco
-- NPTEL
-- IBM
-- Microsoft
-- Coursera
-
----
-
-# 🎯 Current Goals
-
-- Build Secure Full Stack Applications
-
-- Master Offensive Security
-
-- Learn Cloud Security
-
-- Contribute to Open Source
-
-- Participate in CTF Competitions
-
-- Build AI Powered Applications
-
----
-
 # 📫 Connect With Me
 
 <p align="center">
@@ -284,12 +154,6 @@ Modern responsive portfolio showcasing
 <a href="https://github.com/HariMuthuGanesh">
 
 <img src="https://skillicons.dev/icons?i=github"/>
-
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-
-<img src="https://skillicons.dev/icons?i=gmail"/>
 
 </a>
 
