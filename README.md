@@ -26,15 +26,6 @@ I’m **Hari Muthu Ganesh R**, a Computer Science and Engineering student at **N
 
 During my internship at **Mistral Solutions**, I co-developed [Vigil Sense](https://github.com/HariMuthuGanesh/Vigil_Sense). It uses TI mmWave radar to track people on a factory floor and alert operators when someone enters a restricted zone.
 
-<details>
-<summary><strong>How I kept the radar display responsive</strong></summary>
-
-I moved serial reads and packet parsing to a Qt worker thread. The interface receives complete frames, plots the tracks on a floor plan and lets operators export movement data to CSV.
-
-**Tools** · Python, PyQt5, NumPy, TI IWR6843AOP
-
-</details>
-
 ## Selected projects
 
 <p align="center">
