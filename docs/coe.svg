@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="134" viewBox="0 0 420 134">
+<rect width="420" height="134" rx="14" fill="#fae7d8"/>
+<g fill="#824625" font-family="Arial,sans-serif"><text x="61" y="42" font-weight="bold" font-size="22">COE-System</text>
+<text x="23" y="78" font-size="18">Exam registration and hall tickets</text><text x="23" y="110" font-size="15">React · Express · MySQL</text></g>
+<g stroke="#824625" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path transform="translate(22 21)" d="M3 4h18v16H3zM7 9l2 2 3-4M14 9h4M7 15h11"/><path d="M382 43l14-14m-13 0h13v13"/></g></svg>

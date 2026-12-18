@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="134" viewBox="0 0 420 134">
+<rect width="420" height="134" rx="14" fill="#dbead9"/>
+<g fill="#275a39" font-family="Arial,sans-serif"><text x="61" y="42" font-weight="bold" font-size="22">Achuppori</text>
+<text x="23" y="78" font-size="18">Campus printing</text><text x="23" y="110" font-size="15">Flutter · FastAPI · Raspberry Pi</text></g>
+<g stroke="#275a39" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path transform="translate(22 21)" d="M6 10V3h12v7M6 18H2V9h20v9h-4M6 14h12v8H6zM17 12h2"/><path d="M382 43l14-14m-13 0h13v13"/></g></svg>

@@ -37,41 +37,34 @@ I moved serial reads and packet parsing to a Qt worker thread. The interface rec
 
 ## Selected projects
 
-| Project | What I built |
-| :--- | :--- |
-| [**Achuppori**](https://harimuthuganesh.github.io/Portfolio/#project-achuppori) | A campus printing service. A Flutter app sends documents to a FastAPI queue. Raspberry Pi devices collect jobs and print through CUPS. |
-| [**WayPoint**](https://harimuthuganesh.github.io/Portfolio/#project-waypoint) | A Kotlin travel alarm that wakes passengers near their stop, even with the screen off. It gives reminders in Tamil, English and Hindi. |
-| [**VulnSpace**](https://github.com/HariMuthuGanesh/Firebase_Vulnspace) | An Android app that uses Firebase AI to turn CTF and hackathon links into event drafts for club members to review. |
+<p align="center">
+  <a href="https://harimuthuganesh.github.io/Portfolio/#project-achuppori"><img src="./docs/achuppori.svg" width="402" alt="Achuppori · Campus printing"></a>
+  <a href="https://harimuthuganesh.github.io/Portfolio/#project-waypoint"><img src="./docs/waypoint.svg" width="402" alt="WayPoint · Location-based travel alarms"></a>
+  <a href="https://harimuthuganesh.github.io/Portfolio/#project-vulnspace"><img src="./docs/vulnspace.svg" width="402" alt="VulnSpace · CTF and hackathon planning"></a>
+  <a href="https://harimuthuganesh.github.io/Portfolio/#project-coe"><img src="./docs/coe.svg" width="402" alt="COE-System · Exam registration and hall tickets"></a>
+</p>
 
-## Tools I use
+## Organization
+
+<table>
+<tr>
+<td align="center" width="106"><a href="https://github.com/Shadow-Protectors"><img src="https://github.com/Shadow-Protectors.png?size=160" alt="Shadow Protectors" width="76"></a></td>
+<td><strong><a href="https://github.com/Shadow-Protectors">Shadow Protectors</a></strong><br>
+An open-source organization building Android apps and coding platforms.<br>
+<a href="https://github.com/Shadow-Protectors/WayPoint">WayPoint</a> · <a href="https://github.com/Shadow-Protectors/CodeDungeon">CodeDungeon</a> · <a href="https://shadow-protectors.github.io/">Website ↗</a></td>
+</tr>
+</table>
+
+## Coding activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=dark&amp;perline=14">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=light&amp;perline=14">
-    <img src="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=light&amp;perline=14" width="700" alt="Python, Java, Kotlin, TypeScript, React, Flutter, Node.js, FastAPI, MySQL, PostgreSQL, Docker, Linux, Raspberry Pi and Git">
-  </picture>
+  <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#github"><img src="./docs/github.svg" alt="GitHub contributions over 365 days" width="402"></a>
+  <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#leetcode"><img src="./docs/leetcode.svg" alt="LeetCode submissions over 365 days" width="402"></a>
 </p>
 
 <details>
-<summary><strong>Languages, frameworks and platforms</strong></summary>
+<summary>Explore activity by platform</summary>
 
-- **Languages** · Python, Java, Kotlin, JavaScript, TypeScript, C, C++
-- **Web** · React, Next.js, Astro, Tailwind CSS, Node.js, Express, FastAPI
-- **Mobile** · Android, Jetpack Compose, Flutter
-- **Data** · MySQL, PostgreSQL, MongoDB, Firebase
-- **Systems and tooling** · Raspberry Pi, Linux, Docker, Git, GitHub Actions
+[GitHub contributions ↗](https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#github) · [LeetCode submissions ↗](https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#leetcode)
 
 </details>
-
-## Competitions
-
-- **1st place** · Bug Smash debugging contest, Fiestaa ’25
-- **2nd place** · Software Security and Vulnerability Assessment Bootcamp, IIITDM Kancheepuram
-- **3rd place** · Code in Borderlands, Zyverse 2K25
-
-<p align="center">
-  <a href="https://leetcode.com/u/Hari_Ganesh_R/">LeetCode</a> &nbsp; · &nbsp;
-  <a href="https://www.hackerrank.com/profile/hariganesh260">HackerRank</a> &nbsp; · &nbsp;
-  <a href="https://www.geeksforgeeks.org/profile/harimuthuganesh">GeeksforGeeks</a>
-</p>

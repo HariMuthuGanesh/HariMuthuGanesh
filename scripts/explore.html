@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coding activity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef0e9;color:#1a3329;font:16px system-ui}main{width:min(1050px,94%);margin:6vh auto}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+a{color:inherit}h1{font:normal clamp(34px,5vw,56px) Georgia;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:18px;margin:30px 0}article{scroll-margin-top:120px;background:#fbfaf5;color:#24352e;border-radius:18px;overflow:hidden;box-shadow:0 4px 20px #172b1e0b;--accent:#386347}#leetcode{--accent:#975437}
+svg{display:block;width:100%;height:auto;touch-action:pan-y}svg rect{stroke:none}g[data-n]{cursor:crosshair}g.selected polygon{fill:#f6c83f;stroke:#382902;stroke-width:.55}
+button{background:transparent;color:inherit;border:1px solid #8b988e70;border-radius:30px;padding:9px 15px;cursor:pointer;font:inherit}button[aria-pressed=true]{background:#244e39;color:white}
+footer{margin:0 5%;padding:15px 0;border-top:1px solid #d9ddd6;font-size:14px}strong{color:var(--accent)}input{width:100%;accent-color:var(--accent);cursor:pointer;margin:5px 0}
+footer button{padding:6px 12px;font-size:14px}footer a{font-size:14px}footer div{display:flex;gap:6px}
+@media(prefers-color-scheme:dark){body{background:#101a16;color:#f3f3e9}button[aria-pressed=true]{background:#a7dbac;color:#172921}}
+</style>
+<main><header><h1>Coding activity</h1><nav><button aria-pressed="true" id="terrain">3D</button><button aria-pressed="false" id="flat">Calendar</button></nav></header>
+<section>CARDS</section>
+<a href="https://harimuthuganesh.github.io/Portfolio/#activity">View portfolio ↗</a></main>
+<script>
+const panels = [...document.querySelectorAll('article')];
+for (const panel of panels) {
+ const days = [...panel.querySelectorAll('[data-n]')], slider = panel.querySelector('input');
+ const unit = panel.id === 'github' ? 'contribution' : 'submission';
+ function select(i) {
+   i = Math.max(0,Math.min(days.length-1,i));
+   panel.querySelector('.selected')?.classList.remove('selected');
+   const day = days[i], count = Number(day.dataset.n);
+   day.classList.add('selected');
+   slider.value = i;
+   const value = count+' '+unit+(count===1?'':'s');
+   panel.querySelector('strong').textContent = value;
+   panel.querySelector('time').textContent = day.dataset.date;
+   slider.setAttribute('aria-valuetext',day.dataset.date+', '+value);
+ }
+ slider.oninput = () => select(+slider.value);
+ days.forEach((day,i)=>{
+   day.onpointerenter = day.onclick = () => select(i);
+ });
+ panel.querySelector('[data-peak]').onclick = () => select(days.reduce((best,d,i)=>+d.dataset.n > +days[best].dataset.n ? i : best,0));
+ panel.querySelector('[data-last]').onclick = () => select(days.length-1);
+ select(days.length-1);
+}
+function mode(flat) {
+ document.querySelector('#terrain').setAttribute('aria-pressed',!flat);
+ document.querySelector('#flat').setAttribute('aria-pressed',flat);
+ for(const group of document.querySelectorAll('[data-n]')){
+   const top=group.lastElementChild;
+   top.dataset.original ??= top.getAttribute('points');
+   top.setAttribute('points', flat ? group.dataset.flat : top.dataset.original);
+   for (const side of [...group.children].slice(0,-1)) side.style.display=flat?'none':'';
+ }
+}
+document.querySelector('#terrain').onclick=()=>mode(false);
+document.querySelector('#flat').onclick=()=>mode(true);
+if(location.hash==='#leetcode')panels[1].parentNode.prepend(panels[1]);
+</script></html>

@@ -1,0 +1,29 @@
+name: Refresh coding activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 2 * * *'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/activity.py
+      - name: Update changed charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          files=(docs/github.svg docs/leetcode.svg docs/activity.html)
+          if git diff --quiet -- "${files[@]}"; then exit 0; fi
+          jq -n --arg repo "$GITHUB_REPOSITORY" --arg sha "$GITHUB_SHA" \
+            --rawfile page docs/activity.html --rawfile github docs/github.svg --rawfile leetcode docs/leetcode.svg \
+            '{query:"mutation($input:CreateCommitOnBranchInput!){createCommitOnBranch(input:$input){commit{oid}}}",
+              variables:{input:{branch:{repositoryNameWithOwner:$repo,branchName:"main"},
+                expectedHeadOid:$sha,message:{headline:"Refresh coding activity"},
+                fileChanges:{additions:[{path:"docs/activity.html",contents:($page|@base64)},{path:"docs/github.svg",contents:($github|@base64)},{path:"docs/leetcode.svg",contents:($leetcode|@base64)}]}}}}' |
+            gh api graphql --input -
+

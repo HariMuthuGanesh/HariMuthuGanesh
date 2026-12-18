@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="134" viewBox="0 0 420 134">
+<rect width="420" height="134" rx="14" fill="#eae3f5"/>
+<g fill="#543775" font-family="Arial,sans-serif"><text x="61" y="42" font-weight="bold" font-size="22">VulnSpace</text>
+<text x="23" y="78" font-size="18">CTF and hackathon planning</text><text x="23" y="110" font-size="15">Android · Firebase AI</text></g>
+<g stroke="#543775" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><path transform="translate(22 21)" d="M12 2L3 6v6q1 7 9 10 8-3 9-10V6zM8 12l3 3 5-6"/><path d="M382 43l14-14m-13 0h13v13"/></g></svg>
