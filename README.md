@@ -52,10 +52,3 @@ An open-source organization building Android apps and coding platforms.<br>
   <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#github"><img src="./docs/github.svg" alt="GitHub contributions over 365 days" width="402"></a>
   <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#leetcode"><img src="./docs/leetcode.svg" alt="LeetCode submissions over 365 days" width="402"></a>
 </p>
-
-<details>
-<summary>Explore activity by platform</summary>
-
-[GitHub contributions ↗](https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#github) · [LeetCode submissions ↗](https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#leetcode)
-
-</details>
