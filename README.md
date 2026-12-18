@@ -1,184 +1,77 @@
-<h1 align="center">Hi 👋, I'm Hari Muthu Ganesh R</h1>
-
-<h3 align="center">
-💻 Full Stack Developer | 🔐 Cybersecurity Enthusiast | 🤖 AI Explorer
-</h3>
-
 <p align="center">
-  <a href="https://harimuthuganesh.github.io/Portfolio/v1/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome">
-  </a>
-
-  <a href="https://www.linkedin.com/in/harimuthuganesh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-  </a>
-
-  <a href="https://github.com/HariMuthuGanesh">
-    <img src="https://img.shields.io/github/followers/HariMuthuGanesh?style=for-the-badge">
+  <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/" title="Open the interactive dot portrait">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./docs/banner-light.svg">
+    <img src="./docs/banner-light.svg" width="100%" alt="Hello World, I'm Hari! Open my interactive dot portrait.">
+  </picture>
   </a>
 </p>
 
----
-
 <p align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Cybersecurity+Enthusiast;Secure+Software+Builder;AI+Application+Developer;Problem+Solver;Always+Learning+New+Technologies" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=59E2CA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI" width="540" alt="Full-stack development, embedded systems, cybersecurity and applied AI">
+  </picture>
 </p>
 
----
-
-# 🚀 About Me
-
-```yaml
-Name: Hari Muthu Ganesh R
-
-Education:
-  Computer Science Engineering
-
-Roles:
-  - Full Stack Developer
-  - Cybersecurity Enthusiast
-  - AI Explorer
-
-Currently Learning:
-  - Offensive Security
-  - Web Security
-  - AI Agents
-  - Cloud Computing
-
-Interests:
-  - Secure Software Development
-  - Ethical Hacking
-  - OSINT
-  - LLM Applications
-  - DevOps
-```
-
----
-
-# 🌐 Portfolio
-
-### 🔗 Portfolio Website
-
-https://harimuthuganesh.github.io/Portfolio/
-
----
-
-# 💻 Tech Stack
-
-## Languages
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
+  <a href="https://harimuthuganesh.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-08776E?logo=astro&amp;logoColor=white&amp;style=for-the-badge" alt="Visit my portfolio" height="26"></a>
+  <a href="https://harimuthuganesh.github.io/Portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-334C68?logo=readme&amp;logoColor=white&amp;style=for-the-badge" alt="Download my résumé" height="26"></a>
+  <a href="https://www.linkedin.com/in/harimuthuganesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white&amp;style=for-the-badge" alt="Connect on LinkedIn" height="26"></a>
 </p>
 
----
+I’m **Hari Muthu Ganesh R**, a Computer Science and Engineering student at **National Engineering College, Kovilpatti** (2024–2028). I build web and Android apps, work with embedded systems, and compete in cybersecurity challenges.
 
-## Frontend
+During my internship at **Mistral Solutions**, I co-developed [Vigil Sense](https://github.com/HariMuthuGanesh/Vigil_Sense). It uses TI mmWave radar to track people on a factory floor and alert operators when someone enters a restricted zone.
+
+<details>
+<summary><strong>How I kept the radar display responsive</strong></summary>
+
+I moved serial reads and packet parsing to a Qt worker thread. The interface receives complete frames, plots the tracks on a floor plan and lets operators export movement data to CSV.
+
+**Tools** · Python, PyQt5, NumPy, TI IWR6843AOP
+
+</details>
+
+## Selected projects
+
+| Project | What I built |
+| :--- | :--- |
+| [**Achuppori**](https://harimuthuganesh.github.io/Portfolio/#project-achuppori) | A campus printing service. A Flutter app sends documents to a FastAPI queue. Raspberry Pi devices collect jobs and print through CUPS. |
+| [**WayPoint**](https://harimuthuganesh.github.io/Portfolio/#project-waypoint) | A Kotlin travel alarm that wakes passengers near their stop, even with the screen off. It gives reminders in Tamil, English and Hindi. |
+| [**VulnSpace**](https://github.com/HariMuthuGanesh/Firebase_Vulnspace) | An Android app that uses Firebase AI to turn CTF and hackathon links into event drafts for club members to review. |
+
+## Tools I use
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=dark&amp;perline=14">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=light&amp;perline=14">
+    <img src="https://skillicons.dev/icons?i=python,java,kotlin,ts,react,flutter,nodejs,fastapi,mysql,postgres,docker,linux,raspberrypi,git&amp;theme=light&amp;perline=14" width="700" alt="Python, Java, Kotlin, TypeScript, React, Flutter, Node.js, FastAPI, MySQL, PostgreSQL, Docker, Linux, Raspberry Pi and Git">
+  </picture>
 </p>
 
----
+<details>
+<summary><strong>Languages, frameworks and platforms</strong></summary>
 
-## Backend
+- **Languages** · Python, Java, Kotlin, JavaScript, TypeScript, C, C++
+- **Web** · React, Next.js, Astro, Tailwind CSS, Node.js, Express, FastAPI
+- **Mobile** · Android, Jetpack Compose, Flutter
+- **Data** · MySQL, PostgreSQL, MongoDB, Firebase
+- **Systems and tooling** · Raspberry Pi, Linux, Docker, Git, GitHub Actions
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-</p>
+</details>
 
----
+## Competitions
 
-## Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
-</p>
-
----
-
-## DevOps & Cloud
+- **1st place** · Bug Smash debugging contest, Fiestaa ’25
+- **2nd place** · Software Security and Vulnerability Assessment Bootcamp, IIITDM Kancheepuram
+- **3rd place** · Code in Borderlands, Zyverse 2K25
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,aws,vercel,netlify" />
-</p>
-
----
-
-## Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,idea,bash" />
-</p>
-
----
-
-# 📚 Coding Profiles
-
-<p align="center">
-
-<a href="https://leetcode.com/u/Hari_Ganesh_R/">
-
-<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode">
-
-</a>
-
-<a href="https://www.hackerrank.com/profile/hariganesh260">
-
-<img src="https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge&logo=hackerrank">
-
-</a>
-
-<a href="https://www.skillrack.com/faces/resume.xhtml?id=485830&key=9dd1edbba3ada563be737c45555535f6361cb91e">
-
-<img src="https://img.shields.io/badge/SkillRack-Profile-blue?style=for-the-badge">
-
-</a>
-
-</p>
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/harimuthuganesh/">
-
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-
-</a>
-
-<a href="https://github.com/HariMuthuGanesh">
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-</a>
-
-</p>
-
----
-
-# 💡 Quote
-
-> "Think Securely. Build Reliably. Learn Continuously."
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=HariMuthuGanesh&label=Visitors&color=blueviolet&style=for-the-badge"/>
-
-</p>
-
----
-
-<p align="center">
-
-### ⭐ Thanks for visiting my GitHub Profile!
-
-If you like my work, consider giving a ⭐ to my repositories.
-
+  <a href="https://leetcode.com/u/Hari_Ganesh_R/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://www.hackerrank.com/profile/hariganesh260">HackerRank</a> &nbsp; · &nbsp;
+  <a href="https://www.geeksforgeeks.org/profile/harimuthuganesh">GeeksforGeeks</a>
 </p>
