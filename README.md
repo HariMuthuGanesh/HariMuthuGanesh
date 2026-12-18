@@ -29,19 +29,19 @@ During my internship at **Mistral Solutions**, I co-developed [Vigil Sense](http
 ## Selected projects
 
 <p align="center">
-  <a href="https://harimuthuganesh.github.io/Portfolio/#project-achuppori"><picture>
+  <a href="https://harimuthuganesh.github.io/Portfolio/watch/achuppori/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/achuppori-dark.png">
     <img src="./docs/achuppori-light.png" width="402" alt="Achuppori · Send a document from your phone and collect it at a campus printer.">
   </picture></a>
-  <a href="https://harimuthuganesh.github.io/Portfolio/#project-waypoint"><picture>
+  <a href="https://harimuthuganesh.github.io/Portfolio/watch/waypoint/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/waypoint-dark.png">
     <img src="./docs/waypoint-light.png" width="402" alt="WayPoint · Get a spoken reminder before your bus or car reaches your stop.">
   </picture></a>
-  <a href="https://harimuthuganesh.github.io/Portfolio/#project-vulnspace"><picture>
+  <a href="https://harimuthuganesh.github.io/Portfolio/watch/vulnspace/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/vulnspace-dark.png">
     <img src="./docs/vulnspace-light.png" width="402" alt="VulnSpace · Turn CTF and hackathon links into event drafts for club review.">
   </picture></a>
-  <a href="https://harimuthuganesh.github.io/Portfolio/#project-coe"><picture>
+  <a href="https://harimuthuganesh.github.io/Portfolio/watch/coe/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/coe-dark.png">
     <img src="./docs/coe-light.png" width="402" alt="COE-System · Review exam registrations and generate barcoded hall tickets.">
   </picture></a>
