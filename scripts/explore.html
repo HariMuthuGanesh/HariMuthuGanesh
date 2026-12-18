@@ -9,11 +9,19 @@ button{background:transparent;color:inherit;border:1px solid #8b988e70;border-ra
 footer{margin:0 5%;padding:15px 0;border-top:1px solid #d9ddd6;font-size:14px}strong{color:var(--accent)}input{width:100%;accent-color:var(--accent);cursor:pointer;margin:5px 0}
 footer button{padding:6px 12px;font-size:14px}footer a{font-size:14px}footer div{display:flex;gap:6px}
 @media(prefers-color-scheme:dark){body{background:#101a16;color:#f3f3e9}button[aria-pressed=true]{background:#a7dbac;color:#172921}}
+#back{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;text-decoration:none}
+#back:hover{text-decoration:underline}kbd{border:1px solid #89988f85;padding:2px 6px;border-radius:5px;font:12px system-ui}
 </style>
-<main><header><h1>Coding activity</h1><nav><button aria-pressed="true" id="terrain">3D</button><button aria-pressed="false" id="flat">Calendar</button></nav></header>
+<main><a id="back" href="https://github.com/HariMuthuGanesh" aria-keyshortcuts="Escape">← Back to GitHub <kbd>Esc</kbd></a><header><h1>Coding activity</h1><nav><button aria-pressed="true" id="terrain">3D</button><button aria-pressed="false" id="flat">Calendar</button></nav></header>
 <section>CARDS</section>
 <a href="https://harimuthuganesh.github.io/Portfolio/#activity">View portfolio ↗</a></main>
 <script>
+// Direct visits and new tabs may have no prior GitHub history.
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || event.defaultPrevented || event.isComposing || event.repeat) return;
+  event.preventDefault();
+  location.replace(document.querySelector('#back').href);
+});
 const panels = [...document.querySelectorAll('article')];
 for (const panel of panels) {
  const days = [...panel.querySelectorAll('[data-n]')], slider = panel.querySelector('input');
