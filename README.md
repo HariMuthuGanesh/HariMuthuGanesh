@@ -10,9 +10,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=59E2CA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Full-stack+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+applied+AI" width="540" alt="Full-stack development, embedded systems, cybersecurity and applied AI">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=59E2CA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs" width="540" alt="Web and Android development, embedded systems, mmWave radar and cybersecurity">
   </picture>
 </p>
 
@@ -22,9 +22,15 @@
   <a href="https://www.linkedin.com/in/harimuthuganesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white&amp;style=for-the-badge" alt="Connect on LinkedIn" height="26"></a>
 </p>
 
-I’m **Hari Muthu Ganesh R**, a Computer Science and Engineering student at **National Engineering College, Kovilpatti** (2024–2028). I build web and Android apps, work with embedded systems, and compete in cybersecurity challenges.
+I’m **Hari Muthu Ganesh R**, a Computer Science and Engineering student at **National Engineering College, Kovilpatti** (2024–2028). I work on web apps, Android and embedded systems. On campus, I worked on a kiosk that prints documents sent from a phone. For the ride home, I built WayPoint, an Android alarm that wakes me near my stop.
 
-During my internship at **Mistral Solutions**, I co-developed [Vigil Sense](https://github.com/HariMuthuGanesh/Vigil_Sense). It uses TI mmWave radar to track people on a factory floor and alert operators when someone enters a restricted zone.
+I also compete in cybersecurity challenges. I’m [open to engineering internships and project collaborations](https://harimuthuganesh.github.io/Portfolio/#contact).
+
+## Radar work at Mistral Solutions
+
+During my internship, I co-developed **Vigil Sense**, a desktop app that maps people on a factory floor using TI mmWave radar. It alerts operators when someone enters a restricted zone. We kept the map responsive by decoding radar frames on a separate thread in PyQt5.
+
+[Watch the radar demo](https://harimuthuganesh.github.io/Portfolio/watch/vigil-sense/) · [View the Python source](https://github.com/HariMuthuGanesh/Vigil_Sense)
 
 ## Selected projects
 
@@ -43,9 +49,11 @@ During my internship at **Mistral Solutions**, I co-developed [Vigil Sense](http
   </picture></a>
   <a href="https://harimuthuganesh.github.io/Portfolio/watch/coe/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/coe-dark.png">
-    <img src="./docs/coe-light.png" width="402" alt="COE-System · Review exam registrations and generate barcoded hall tickets.">
+    <img src="./docs/coe-light.png" width="402" alt="NEC Examinations · Review exam registrations and generate barcoded hall tickets.">
   </picture></a>
 </p>
+
+**[HillCharity](https://harimuthuganesh.github.io/Portfolio/watch/hillcharity/)** connects online donations with the work that follows. Staff can reconcile payments, find donor records and issue receipts. [Visit the site](https://www.hillcharity.com/)
 
 ## Organization
 
@@ -64,3 +72,5 @@ An open-source organization building Android apps and coding platforms.<br>
   <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#github"><img src="./docs/github.svg" alt="GitHub contributions over 365 days" width="402"></a>
   <a href="https://harimuthuganesh.github.io/HariMuthuGanesh/activity.html#leetcode"><img src="./docs/leetcode.svg" alt="LeetCode submissions over 365 days" width="402"></a>
 </p>
+
+[Interactive activity charts](https://harimuthuganesh.github.io/Portfolio/#activity) · [LeetCode](https://leetcode.com/u/Hari_Ganesh_R/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/harimuthuganesh)
