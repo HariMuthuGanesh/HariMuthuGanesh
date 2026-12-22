@@ -8,13 +8,7 @@
   </a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=59E2CA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2700&amp;pause=1500&amp;color=056B68&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Web+and+Android+development;Embedded+systems+and+mmWave+radar;Cybersecurity+and+CTFs" width="540" alt="Web and Android development, embedded systems, mmWave radar and cybersecurity">
-  </picture>
-</p>
+<h2 align="center">Full Stack Developer · Security Explorer</h2>
 
 <p align="center">
   <a href="https://harimuthuganesh.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-08776E?logo=astro&amp;logoColor=white&amp;style=for-the-badge" alt="Visit my portfolio" height="26"></a>
@@ -22,9 +16,17 @@
   <a href="https://www.linkedin.com/in/harimuthuganesh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;logoColor=white&amp;style=for-the-badge" alt="Connect on LinkedIn" height="26"></a>
 </p>
 
-I’m **Hari Muthu Ganesh R**, a Computer Science and Engineering student at **National Engineering College, Kovilpatti** (2024–2028). I work on web apps, Android and embedded systems. On campus, I worked on a kiosk that prints documents sent from a phone. For the ride home, I built WayPoint, an Android alarm that wakes me near my stop.
+I study Computer Science and Engineering at **National Engineering College, Kovilpatti** (2024–2028). I build web apps for campus, including a print kiosk students can use from their phones. I also built WayPoint, an Android alarm that wakes me near my stop.
 
-I also compete in cybersecurity challenges. I’m [open to engineering internships and project collaborations](https://harimuthuganesh.github.io/Portfolio/#contact).
+**Security highlights** · I placed second in two events, the Capture the Flag competition at KPR College of Technology and the Software Security and Vulnerability Assessment Bootcamp at IIITDM Kancheepuram.
+
+[Open to internships and project collaborations](https://harimuthuganesh.github.io/Portfolio/#contact)
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,java,python,js,git,docker" alt="React, Node.js, Express, MongoDB, PostgreSQL, Java, Python, JavaScript, Git, Docker">
+</p>
 
 ## Radar work at Mistral Solutions
 
